@@ -1,0 +1,60 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* PBMVanguardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* PBMVanguardApp.swift */; };
+		A10000000000000000000002 /* logic.js in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* logic.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* PBMVanguardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PBMVanguardApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* logic.js */ = {isa = PBXFileReference; lastKnownFileType = text.javascript; path = logic.js; sourceTree = "<group>"; };
+		B10000000000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000000000000000000004 /* PBMVanguard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PBMVanguard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {isa = PBXGroup; children = (D10000000000000000000002 /* PBMVanguard */, D10000000000000000000003 /* Products */,); sourceTree = "<group>"; };
+		D10000000000000000000002 /* PBMVanguard */ = {isa = PBXGroup; path = PBMVanguard; sourceTree = "<group>"; children = (B10000000000000000000001 /* PBMVanguardApp.swift */, B10000000000000000000003 /* Info.plist */, D10000000000000000000004 /* Resources */,); };
+		D10000000000000000000003 /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (B10000000000000000000004 /* PBMVanguard.app */,); };
+		D10000000000000000000004 /* Resources */ = {isa = PBXGroup; path = Resources; sourceTree = "<group>"; children = (B10000000000000000000002 /* logic.js */,); };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10000000000000000000001 /* PBMVanguard */ = {isa = PBXNativeTarget; buildConfigurationList = G10000000000000000000001 /* Build configuration list for PBMVanguard target */; buildPhases = (E10000000000000000000001 /* Sources */, C10000000000000000000001 /* Frameworks */, E10000000000000000000002 /* Resources */,); buildRules = (); dependencies = (); name = PBMVanguard; productName = PBMVanguard; productReference = B10000000000000000000004 /* PBMVanguard.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		H10000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {F10000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = G10000000000000000000002 /* Build configuration list for PBMVanguard project */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; mainGroup = D10000000000000000000001; productRefGroup = D10000000000000000000003 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (F10000000000000000000001 /* PBMVanguard */,); };
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E10000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001 /* PBMVanguardApp.swift in Sources */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E10000000000000000000002 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000002 /* logic.js in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		I10000000000000000000001 /* Debug target */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PBMVanguard/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 15.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PBMVanguard; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		I10000000000000000000002 /* Release target */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PBMVanguard/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 15.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PBMVanguard; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		I10000000000000000000003 /* Project Debug */ = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+		I10000000000000000000004 /* Project Release */ = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G10000000000000000000001 /* Build configuration list for PBMVanguard target */ = {isa = XCConfigurationList; buildConfigurations = (I10000000000000000000001 /* Debug target */, I10000000000000000000002 /* Release target */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		G10000000000000000000002 /* Build configuration list for PBMVanguard project */ = {isa = XCConfigurationList; buildConfigurations = (I10000000000000000000003 /* Project Debug */, I10000000000000000000004 /* Project Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = H10000000000000000000001 /* Project object */;
+}
